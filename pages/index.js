@@ -71,11 +71,11 @@ export default function Index({AllData, HealthData, EducationData,AnimalData}) {
 
 export async function getStaticProps() {
   const provider = new ethers.providers.JsonRpcProvider(
-    process.env.NEXT_PUBLIC_RPC_URL
+    'http://127.0.0.1:8545'
   );
 
   const contract = new ethers.Contract(
-    process.env.NEXT_PUBLIC_ADDRESS,
+    '0x5fbdb2315678afecb367f032d93f642f64180aa3',
     CampaignFactory.abi,
     provider
   );

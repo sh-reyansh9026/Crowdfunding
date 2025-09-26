@@ -17,18 +17,18 @@ module.exports = {
     localhost: {
       url: "http://127.0.0.1:8545"
     },
-    polygon: {
-      url: process.env.NEXT_PUBLIC_RPC_URL,
-      accounts: [privateKey],
-      gasPrice: 30000000000, // 30 Gwei
-      gas: 5000000
-    },
-    mumbai: {
-      url: process.env.NEXT_PUBLIC_MUMBAI_RPC_URL || "https://rpc-mumbai.maticvigil.com",
-      accounts: [privateKey],
-      gasPrice: 3000000000, // 3 Gwei for testnet
-      gas: 5000000
-    }
+    // polygon: {
+    //   url: process.env.NEXT_PUBLIC_RPC_URL,
+    //   accounts: [privateKey],
+    //   gasPrice: 30000000000, // 30 Gwei
+    //   gas: 5000000
+    // },
+    // mumbai: {
+    //   url: process.env.NEXT_PUBLIC_MUMBAI_RPC_URL || "https://rpc-mumbai.maticvigil.com",
+    //   accounts: [privateKey],
+    //   gasPrice: 3000000000, // 3 Gwei for testnet
+    //   gas: 5000000
+    // }
   }
 };
 

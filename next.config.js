@@ -2,8 +2,13 @@
 const nextConfig = {
   reactStrictMode: true,
   images: {
-    domains:  ['ipfs.infura.io', 'th.bing.com', 'crowdfunding.infura-ipfs.io']
-   }
-}
+    domains: ['ipfs.infura.io', 'th.bing.com', 'crowdfunding.infura-ipfs.io']
+  },
+  api: {
+    bodyParser: {
+      sizeLimit: '10mb',
+    },
+  },
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;
